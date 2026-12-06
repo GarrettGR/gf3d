@@ -60,3 +60,6 @@ gf3d
 
 # IDE settings
 .idea/
+
+# Nix build artifacts
+result
